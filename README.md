@@ -1,123 +1,158 @@
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-mobile-dark.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/profile/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/hero-desktop-light.svg">
+  <img src="assets/profile/hero-desktop-dark.svg" alt="Sahil Sameer Siddique — Software engineer. Backend-focused full stack. APIs, data, and AI that behave." width="100%">
+</picture>
+
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sahil Sameer Siddique, backend-first full stack engineer" width="100%"/>
+<a href="https://sahil-sameer-portfolio.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/link-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/link-portfolio-light.svg">
+  <img src="assets/profile/link-portfolio-dark.svg" alt="Visit my portfolio" width="120">
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/sahil-sameer-siddique/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/link-linkedin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/link-linkedin-light.svg">
+  <img src="assets/profile/link-linkedin-dark.svg" alt="Connect on LinkedIn" width="120">
+</picture>
+</a>
+<a href="mailto:sahilsameer.dev18@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/link-contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/link-contact-light.svg">
+  <img src="assets/profile/link-contact-dark.svg" alt="Email Sahil" width="120">
+</picture>
+</a>
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0B0C0F?style=for-the-badge&logo=vercel&logoColor=B8935A&labelColor=0B0C0F&color=B8935A)](https://sahil-sameer-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B0C0F?style=for-the-badge&logo=linkedin&logoColor=B8935A&labelColor=0B0C0F&color=B8935A)](https://www.linkedin.com/in/sahil-sameer-siddique/)
-[![Email](https://img.shields.io/badge/OPEN_TO-SDE_ROLES-0B0C0F?style=for-the-badge&logo=gmail&logoColor=B8935A&labelColor=0B0C0F&color=B8935A)](mailto:sahilsameer.dev18@gmail.com)
+**Delhi, India · Open to backend and full-stack opportunities**
 
 </div>
 
-<br/>
+## Engineering evidence
 
-## Hi, I'm Sahil
+<a href="https://github.com/SahilSameer18/prepstack/blob/194d5a7deb26704efc743d95df4c089202bbaa8d/docs/research/SCALING_REPORT.md">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/evidence-throughput-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/evidence-throughput-light.svg">
+  <img src="assets/profile/evidence-throughput-dark.svg" alt="PrepStack: 5.1 times local throughput improvement, 24 to 122 requests per second. Open the scaling report." width="250">
+</picture>
+</a>
+<a href="https://github.com/SahilSameer18/InForge/blob/6ae2e27ef6ad14a8cc4edc70d9a2093a3ad7eddb/README.md#measured-performance-live-deployment-not-design-targets">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/evidence-sync-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/evidence-sync-light.svg">
+  <img src="assets/profile/evidence-sync-dark.svg" alt="InForge: approximately 16-second Gmail sync in a recorded live test, October 2026. Open the test context." width="250">
+</picture>
+</a>
+<a href="https://github.com/SahilSameer18/prepstack/blob/194d5a7deb26704efc743d95df4c089202bbaa8d/TESTING.md">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/evidence-tests-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/evidence-tests-light.svg">
+  <img src="assets/profile/evidence-tests-dark.svg" alt="PrepStack: 1,214 server tests reported passing locally on 19 December 2026. Open the test report." width="250">
+</picture>
+</a>
 
-I'm a full stack engineer who starts at the **server**: auth flows, request validation, rate limiting and honest error handling. Then I build the interface on top of something that can carry weight.
+<sub>Historical, documented results: PrepStack throughput was measured at 100 concurrent requests on a laptop with an in-memory database; InForge sync was a recorded live test. These are not production capacity or latency guarantees. Test totals refer to the dated local report.</sub>
 
-> *Most apps don't fail on the landing page. They fail at the login, the edge case, the 10,001st request.*
+## Building the systems behind the interface
 
-📍 New Delhi, India
-🎯 Looking for **SDE / Full Stack** roles on backend-leaning, product-focused teams
-🎓 <!-- TODO: B.Tech / degree, college, graduation year -->
-🧠 Interested in system design and developer tooling
+I’m **Sahil Sameer Siddique**, a full-stack developer with a backend focus. I build secure APIs, reliable data flows, background jobs and AI features with explicit guardrails, then connect them to useful React interfaces.
 
-<br/>
+I care about the engineering at the edges: validation, access control, idempotency, recovery and clear failure states.
 
-## What I care about
+## Selected engineering work
 
-| | |
-|:--|:--|
-| 🔐 **Security by default** | Rotating refresh tokens, HTTP-only cookies, server-side token blacklisting, cycle-guarded tree structures. |
-| 🧱 **Layered validation** | Zod schemas at the edge, typed data in the middle, and rate limits in front of both. |
-| 🤖 **Schema-validated AI** | Model output is forced into a JSON schema and validated. Resource links are matched server-side, never generated by the model. |
-| 🚀 **Shipped, not stashed** | Every project below is deployed and has a working link. |
+<a href="https://github.com/SahilSameer18/InForge">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/profile/inforge-mobile-dark.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/profile/inforge-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/inforge-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/inforge-desktop-light.svg">
+  <img src="assets/profile/inforge-desktop-dark.svg" alt="Explore InForge source code" width="100%">
+</picture>
+</a>
 
-<br/>
+### InForge
 
-## Selected work
+**AI proposes. Rules govern execution.** InForge is a Gmail triage platform where deterministic safety policies allow, block or request approval for suggested actions. Pub/Sub notifications feed BullMQ workers, with audit history and undo for supported changes.
+
+Node.js · Express · PostgreSQL · Prisma · Redis · BullMQ · Gemini
+
+[**Source ↗**](https://github.com/SahilSameer18/InForge) &nbsp; · &nbsp; [**Live app ↗**](https://inforge-s.vercel.app/) &nbsp; · &nbsp; [Architecture & safety policies ↗](https://github.com/SahilSameer18/InForge#-key-architectural-pillars)
+
+<a href="https://github.com/SahilSameer18/prepstack">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/profile/prepstack-mobile-dark.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/profile/prepstack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/prepstack-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/prepstack-desktop-light.svg">
+  <img src="assets/profile/prepstack-desktop-dark.svg" alt="Explore PrepStack source code" width="100%">
+</picture>
+</a>
+
+### PrepStack
+
+**A study plan built to survive a missed week.** PrepStack creates deterministic, time-budgeted interview plans with spaced reviews and recoverable schedules. Its resume-to-job analyzer checks model-cited evidence and calculates scores in server code.
+
+Node.js · Express · MongoDB · Mongoose · Redis · Gemini · React
+
+[**Source ↗**](https://github.com/SahilSameer18/prepstack) &nbsp; · &nbsp; [**Live app ↗**](https://prepstack-ss.vercel.app/) &nbsp; · &nbsp; [Engineering decisions ↗](https://github.com/SahilSameer18/prepstack#key-engineering-decisions)
+
+<a href="https://github.com/SahilSameer18/vaultDrive">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/profile/vaultdrive-mobile-dark.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/profile/vaultdrive-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/vaultdrive-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/vaultdrive-desktop-light.svg">
+  <img src="assets/profile/vaultdrive-desktop-dark.svg" alt="Explore VaultDrive source code" width="100%">
+</picture>
+</a>
+
+### VaultDrive
+
+**Files go straight to cloud storage.** VaultDrive uses signed direct-to-Cloudinary uploads, quota reservations and retry-safe confirmation. It also supports controlled file sharing, refresh-token rotation, nested folders and recoverable trash.
+
+Node.js · Express · PostgreSQL · Prisma · Cloudinary · React
+
+[**Source ↗**](https://github.com/SahilSameer18/vaultDrive) &nbsp; · &nbsp; [**Live app ↗**](https://vaultdrive-s.vercel.app/) &nbsp; · &nbsp; [Deployment & operations ↗](https://github.com/SahilSameer18/vaultDrive/blob/main/docs/DEPLOYMENT.md)
+
+<sub>Hosted demos may take longer on the first request while their backend wakes up.</sub>
+
+**Also built: [mindMesh ↗](https://github.com/SahilSameer18/mindMesh)** — a collaborative knowledge canvas with Socket.IO room synchronization, transcript-linked AI extraction and meeting synthesis. [Live app ↗](https://mindmesh-s.vercel.app/) · [Architecture ↗](https://github.com/SahilSameer18/mindMesh/blob/main/ARCHITECTURE.md)
+
+## Technical toolkit
+
+**Backend & messaging**  
+Node.js · Express · REST APIs · BullMQ · Google Cloud Pub/Sub · Socket.IO
+
+**Data & storage**  
+PostgreSQL · MongoDB · Redis · Prisma · Mongoose · Cloudinary
+
+**Security & AI integration**  
+JWT · OAuth 2.0 · Zod · Gemini API · Groq API · Structured output validation
+
+**Product & delivery**  
+JavaScript · C++ · React · Tailwind CSS · Git · Postman · Vercel · Render
+
+**Testing**  
+Node.js test runner · Vitest · Playwright · Supertest
+
+## Current focus
+
+Java, system design, database consistency and reliable asynchronous systems.
+
+---
 
 <div align="center">
 
-<a href="https://prepstack-ss.vercel.app/"><img src="assets/work-prepstack.svg" alt="PrepStack card" width="100%"/></a>
+**Good software earns trust at the edges.**
 
-</div>
-
-**PrepStack** · AI-assisted interview preparation
-Gemini output is constrained to JSON schemas, and recommended resources are matched against a server-side catalogue instead of being invented by the model.
-<!-- TODO: one metric, e.g. number of users, tests, or endpoints -->
-`Node.js` `Express` `PostgreSQL` `Prisma` `Gemini` `React` `TypeScript`
-[Live demo](https://prepstack-ss.vercel.app/) · [Source](https://github.com/SahilSameer18/prepstack)
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/SahilSameer18/InForge"><img src="assets/work-inforge.svg" alt="InForge card" width="100%"/></a>
-
-</div>
-
-**InForge** · Backend-focused platform
-<!-- TODO: one sentence on what InForge does and its hardest engineering problem -->
-Production-style API with authentication, validation and rate limiting. The free-tier host sleeps when idle, so the first request can take up to a minute.
-`Node.js` `Express` `JWT` `Zod` `Redis`
-[System health](https://inforge-fgdb.onrender.com/api/health) · [Source](https://github.com/SahilSameer18/InForge)
-
-<br/>
-
-<div align="center">
-
-<a href="https://vaultdrive-s.vercel.app"><img src="assets/work-vaultdrive.svg" alt="VaultDrive card" width="100%"/></a>
-
-</div>
-
-**VaultDrive** · Secure file storage
-Refresh-token rotation with server-side blacklisting, plus cycle-guarded folder trees so a move operation can never make a folder its own ancestor.
-`Node.js` `Express` `MongoDB` `Mongoose` `JWT` `React`
-[Live demo](https://vaultdrive-s.vercel.app) · [Source](https://github.com/SahilSameer18/vaultDrive)
-
-<br/>
-
-<div align="center">
-
-<a href="https://mindmesh-s.vercel.app/"><img src="assets/work-mindmesh.svg" alt="mindMesh card" width="100%"/></a>
-
-</div>
-
-**mindMesh** · Connected-ideas workspace
-<!-- TODO: one sentence on what mindMesh does and its hardest engineering problem -->
-Real-time features built on Socket.IO with a typed API layer.
-`Node.js` `Socket.IO` `React` `TypeScript` `Tailwind`
-[Live demo](https://mindmesh-s.vercel.app/) · [Source](https://github.com/SahilSameer18/mindMesh)
-
-<br/>
-
-## Toolkit
-
-| | |
-|:--|:--|
-| **Backend** | Node.js · Express · REST · JWT · Zod · Socket.IO |
-| **Frontend** | React · TypeScript · Tailwind CSS |
-| **Data** | PostgreSQL · MongoDB · Redis · Prisma · Mongoose |
-| **AI** | Gemini (structured output) · Groq |
-| **APIs** | Google Places |
-| **Ship** | Git · GitHub · Vercel · Render · Neon · Postman |
-
-<br/>
-
-## Currently
-
-- Building and refining **PrepStack** and **InForge**
-- Going deeper on system design: caching, queues, and failure modes
-
-<br/>
-
-<div align="center">
-
-**Let's build something that holds up.**
-[sahilsameer.dev18@gmail.com](mailto:sahilsameer.dev18@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0C0F,100:B8935A&height=90&section=footer" width="100%" alt=""/>
+[Portfolio](https://sahil-sameer-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sahil-sameer-siddique/) · [sahilsameer.dev18@gmail.com](mailto:sahilsameer.dev18@gmail.com)
 
 </div>
