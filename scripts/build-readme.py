@@ -42,7 +42,7 @@ projects=[
  ('inforge','InForge','https://github.com/SahilSameer18/InForge','https://inforge-s.vercel.app/',
   '**AI proposes. Rules govern execution.** InForge is a Gmail triage platform where deterministic safety policies allow, block or request approval for suggested actions. Pub/Sub notifications feed BullMQ workers, with audit history and undo for supported changes.',
   'Node.js · Express · PostgreSQL · Prisma · Redis · BullMQ · Gemini',
-  'Architecture & safety policies','https://github.com/SahilSameer18/InForge#-key-architectural-pillars'),
+  'Architecture & safety policies','https://github.com/SahilSameer18/InForge#%EF%B8%8F-key-architectural-pillars'),
  ('prepstack','PrepStack','https://github.com/SahilSameer18/prepstack','https://prepstack-ss.vercel.app/',
   '**A study plan built to survive a missed week.** PrepStack creates deterministic, time-budgeted interview plans with spaced reviews and recoverable schedules. Its resume-to-job analyzer checks model-cited evidence and calculates scores in server code.',
   'Node.js · Express · MongoDB · Mongoose · Redis · Gemini · React',

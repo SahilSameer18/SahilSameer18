@@ -84,7 +84,7 @@ I care about the engineering at the edges: validation, access control, idempoten
 
 Node.js · Express · PostgreSQL · Prisma · Redis · BullMQ · Gemini
 
-[**Source ↗**](https://github.com/SahilSameer18/InForge) &nbsp; · &nbsp; [**Live app ↗**](https://inforge-s.vercel.app/) &nbsp; · &nbsp; [Architecture & safety policies ↗](https://github.com/SahilSameer18/InForge#-key-architectural-pillars)
+[**Source ↗**](https://github.com/SahilSameer18/InForge) &nbsp; · &nbsp; [**Live app ↗**](https://inforge-s.vercel.app/) &nbsp; · &nbsp; [Architecture & safety policies ↗](https://github.com/SahilSameer18/InForge#%EF%B8%8F-key-architectural-pillars)
 
 <a href="https://github.com/SahilSameer18/prepstack">
 <picture>
